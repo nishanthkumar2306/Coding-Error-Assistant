@@ -6,3 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
+
+.vscode/
+data/*.sqlite*
+*.db-wal
