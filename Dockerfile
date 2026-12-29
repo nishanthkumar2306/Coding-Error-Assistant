@@ -1,4 +1,4 @@
-FROM node:20-bookworm
+FROM node:22-bookworm
 
 # Install all 6 language toolchains (Python, Java, C/C++, R)
 RUN apt-get update && apt-get install -y --no-install-recommends \
