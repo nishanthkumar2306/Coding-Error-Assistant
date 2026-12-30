@@ -2,6 +2,8 @@
 
 A full-stack developer workspace for detecting programming errors, understanding root causes, reviewing side-by-side code fixes, running code safely in an isolated sandbox, practicing algorithms, and preparing for technical interviews.
 
+**Live Demo:** [coding-error-assistant-1.onrender.com](https://coding-error-assistant-1.onrender.com) 
+
 ## Architecture
 
 This workspace runs on a unified **Node.js + Express + Vite + React + TypeScript** stack with built-in **SQLite** persistence (`node:sqlite` `DatabaseSync`), real compiler/AST integrations, and optional server-side **Gemini AI** (`@google/genai` Interactions API).
