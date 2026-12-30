@@ -2,7 +2,7 @@
 
 A full-stack developer workspace for detecting programming errors, understanding root causes, reviewing side-by-side code fixes, running code safely in an isolated sandbox, practicing algorithms, and preparing for technical interviews.
 
-**Live Demo:** [coding-error-assistant-1.onrender.com](https://coding-error-assistant-1.onrender.com) 
+**Live Demo:** [coding-error-assistant.onrender.com](https://coding-error-assistant-1.onrender.com) 
 
 ## Architecture
 
